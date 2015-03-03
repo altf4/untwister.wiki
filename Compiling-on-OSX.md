@@ -34,6 +34,8 @@ You should now have a functional binary, for help see:
 
 ### Compiling the Unit Tests
 
+Unit tests are only for developers and not required for using Untwister, but they may be useful if you want to ensure everything is running as expected on your system.
+
  * First install CPPUnit with the command `brew install cppunit`
  * Next simply run a `make tests`
 
