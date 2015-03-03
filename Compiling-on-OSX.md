@@ -14,7 +14,7 @@ First grab the latest code from github:
 git@github.com:altf4/untwister.git
 ```
 
-Untwister is built from the command line, you can import the project into Xcode if you want but it's not required. Open the Terminal app and `cd` into the Untwister repo.
+Untwister is built from the command line, you can import the project into Xcode if you want but it's not required. Open the Terminal app and `cd` into the Untwister repo, and simply run a `make` command:
 
 ```
 ➜  untwister git:(master) make
