@@ -1,4 +1,4 @@
-# Compiling Untwister on OSX
+# Untwister on OSX
 
 ### Prerequisites 
 
@@ -30,6 +30,11 @@ You should now have a functional binary, for help see:
 ```
 ./untwister -h
 ```
+
+### Python Bindings
+
+* To build the Python bindings first install the Boost Python library using the command `brew install boost-python`
+* Next simply run `make python`
 
 
 ### Compiling the Unit Tests
